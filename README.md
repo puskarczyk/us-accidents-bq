@@ -95,7 +95,7 @@ Projekt został zaprojektowany tak, aby w pełni wykorzystać możliwości darmo
    KAGGLE_TOKEN = "twoj-token-api-kaggle"
    ```
 3. Uruchom kolejno komórki notatnika.
-4. Podczas wykonywania pierwszej komórki zatwierdź okno autoryzacji OAuth Google Cloud. Cały proces importu, profilowania, czyszczenia i budowy warstwy analitycznej wykona się automatycznie w ok. 5–6 minut.
+4. Podczas wykonywania pierwszej komórki zatwierdź okno autoryzacji OAuth Google Cloud. 
 
 ---
 
